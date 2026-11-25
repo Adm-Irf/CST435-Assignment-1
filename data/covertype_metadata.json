@@ -1,0 +1,66 @@
+{
+  "name": "UCI CoverType",
+  "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/covtype/covtype.data.gz",
+  "citation": "Blackard, J. (1998). Covertype. UCI. DOI: 10.24432/C50K5N",
+  "license": "CC BY 4.0",
+  "raw_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+  "source_rows": 581012,
+  "features": [
+    "Elevation",
+    "Aspect_sin",
+    "Aspect_cos",
+    "Slope",
+    "Horizontal_Distance_To_Hydrology",
+    "Vertical_Distance_To_Hydrology",
+    "Horizontal_Distance_To_Roadways",
+    "Hillshade_9am",
+    "Hillshade_Noon",
+    "Hillshade_3pm",
+    "Horizontal_Distance_To_Fire_Points"
+  ],
+  "seed": 42,
+  "preprocessing": "First 10 numeric fields; aspect becomes sin/cos; population z-score using full dataset; seeded row shuffle; nested prefixes; 8 decimal places. Labels and 44 binary indicators excluded.",
+  "means": [
+    2959.3653005445717,
+    0.1846175120771507,
+    0.17538705947115524,
+    14.103703537964416,
+    269.42821662891197,
+    46.41885537647989,
+    2350.146611429607,
+    212.14604861862082,
+    223.31871630877967,
+    142.52826275533675,
+    1980.2912263430649
+  ],
+  "scales": [
+    279.984493304789,
+    0.6785265779673779,
+    0.689026441144589,
+    7.488235370340345,
+    212.54917268195604,
+    58.29518145988839,
+    1559.2535280531056,
+    26.769865767977766,
+    19.768680141362097,
+    38.27449629358354,
+    1324.1940702203387
+  ],
+  "datasets": [
+    {
+      "file": "covertype_10000.csv",
+      "rows": 10000,
+      "sha256": "6542f4571b233b526efb575deb0f420432afa7a8a9d07dbfe13e7502088ec2ea"
+    },
+    {
+      "file": "covertype_100000.csv",
+      "rows": 100000,
+      "sha256": "19bc4a613567ea4cc3b56ec550b3cf22b1449c0956c6f27365f82b7e5a93f5f3"
+    },
+    {
+      "file": "covertype_581012.csv",
+      "rows": 581012,
+      "sha256": "a3a160bef1d744425c54a8aac83ea2db986928c743405a621026fa2ff16b176f"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+build/
+results/
+archive/report/qa/
+__pycache__/
+*.zip
+~$*
